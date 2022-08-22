@@ -62,15 +62,6 @@
   product(bool, UseContainerSupport, true,                              \
           "Enable detection and runtime container configuration support") \
                                                                         \
-  product(bool, UseContainerCpuShares, false,                           \
-          "Include CPU shares in the CPU availability"                  \
-          " calculation.")                                              \
-                                                                        \
-  product(bool, PreferContainerQuotaForCPUCount, true,                  \
-          "Calculate the container CPU availability based on the value" \
-          " of quotas (if set), when true. Otherwise, use the CPU"    \
-          " shares value, provided it is less than quota.")             \
-                                                                        \
   diagnostic(bool, DumpPrivateMappingsInCore, true,                     \
           "If true, sets bit 2 of /proc/PID/coredump_filter, thus "     \
           "resulting in file-backed private mappings of the process to "\
