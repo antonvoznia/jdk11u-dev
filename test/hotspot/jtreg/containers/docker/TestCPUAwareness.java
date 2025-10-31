@@ -196,12 +196,6 @@ public class TestCPUAwareness {
             .addDockerOpts("--cpu-quota=" + quota)
             .addDockerOpts("--cpu-shares=" + shares);
 
-<<<<<<< HEAD
-        if (useContainerCpuShares) opts.addJavaOpts("-XX:+UseContainerCpuShares");
-        if (!usePreferContainerQuotaForCPUCount) opts.addJavaOpts("-XX:-PreferContainerQuotaForCPUCount");
-
-=======
->>>>>>> db772276848 (8282684: Obsolete UseContainerCpuShares and PreferContainerQuotaForCPUCount flags)
         Common.run(opts)
             .shouldMatch("active_processor_count.*" + expectedAPC);
     }
